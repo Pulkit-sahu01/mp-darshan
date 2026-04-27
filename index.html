@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP दर्शन और मनोरंजन</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #fff5e6; color: #333; }
+        header { background: #ff9933; color: white; padding: 15px; text-align: center; }
+        .container { padding: 10px; }
+        .card { background: white; padding: 15px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        
+        /* एड्स के लिए खास स्टाइल */
+        .ad-space { 
+            background: #f0f0f0; 
+            border: 1px dashed #bbb; 
+            margin: 10px 0; 
+            min-height: 100px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: 12px; 
+            color: #888;
+            text-align: center;
+        }
+        
+        #timer { font-size: 24px; color: #d63031; font-weight: bold; }
+        .btn { display: none; background: #27ae60; color: white; padding: 15px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🙏 मध्य प्रदेश दर्शन</h1>
+</header>
+
+<div class="container">
+
+    <div class="ad-space">
+        विज्ञापन यहाँ दिखेगा (Banner Ad)
+    </div>
+
+    <div class="card">
+        <h2>🚩 प्रमुख मंदिर</h2>
+        <p><b>महाकालेश्वर:</b> उज्जैन की पावन नगरी।</p>
+        <p><b>ओंकारेश्वर:</b> नर्मदा तट का ज्योतिर्लिंग।</p>
+    </div>
+
+    <div class="ad-space">
+        विज्ञापन यहाँ दिखेगा (Native Ad)
+    </div>
+
+    <div class="card">
+        <h2>😂 मजेदार चुटकुला</h2>
+        <p>पप्पू: मम्मी, क्या मैं भगवान की तरह दिखता हूँ?<br>
+        मम्मी: नहीं, क्यों?<br>
+        पप्पू: क्योंकि मैं कहीं भी जाता हूँ, सब यही कहते हैं - 'हे भगवान! फिर आ गया'!</p>
+    </div>
+
+    <div class="card" style="text-align: center;">
+        <h3>🤔 पहेली का उत्तर देखें</h3>
+        <p id="msg">अगला विज्ञापन खत्म होने का इंतज़ार करें...</p>
+        <div id="timer">15</div>
+        
+        <div class="ad-space">
+            विज्ञापन यहाँ दिखेगा (Square Ad)
+        </div>
+
+        <a href="#" id="specialBtn" class="btn" onclick="alert('उत्तर: परछाई')">उत्तर और इनाम देखें</a>
+    </div>
+
+</div>
+
+<script>
+    let count = 15;
+    let countdown = setInterval(function() {
+        count--;
+        document.getElementById("timer").innerHTML = count;
+        if (count <= 0) {
+            clearInterval(countdown);
+            document.getElementById("timer").style.display = "none";
+            document.getElementById("msg").style.display = "none";
+            document.getElementById("specialBtn").style.display = "inline-block";
+        }
+    }, 1000);
+</script>
+
+</body>
+</html>
+<div class="card">
+    <h2>😂 आज का मज़ाक</h2>
+    <p class="joke">
+        <b>पप्पू:</b> डॉक्टर साहब, आपने जो पर्ची दी थी वो मैंने खा ली!<br>
+        <b>डॉक्टर:</b> अरे भाई! उसे खाना नहीं था, उससे दवाई खरीदनी थी!<br>
+        <b>पप्पू:</b> डॉक्टर साहब, पर्ची पर "सुबह-शाम" लिखा था, मुझे लगा रोटी के साथ खानी होगी! 😂
+    </p>
+    <hr>
+    <p class="joke">
+        <b>पत्नी:</b> शादी से पहले तो तुम मुझे बड़े गिफ्ट देते थे, अब क्या हुआ?<br>
+        <b>पति:</b> पगली, क्या कभी किसी ने मछली पकड़ने के बाद उसे चारा डाला है? 🎣😂
+    </p>
+</div>
+<div class="card" style="background: #fffaf0; border-left: 5px solid #ff4500;">
+    <h2 style="color: #ff4500;">🕉️ श्रीकृष्ण के अनमोल संदेश</h2>
+    
+    <div style="margin-bottom: 15px; border-bottom: 1px solid #ddd; padding-bottom: 10px;">
+        <p><b>1. फल की चिंता छोड़ो:</b><br>
+        "तुम्हारा अधिकार सिर्फ कर्म करने पर है, उसके फल पर नहीं। फल की इच्छा छोड़कर मेहनत करो।"</p>
+    </div>
+
+    <div style="margin-bottom: 15px; border-bottom: 1px solid #ddd; padding-bottom: 10px;">
+        <p><b>2. मन को जीतो:</b><br>
+        "जो मन को वश में नहीं करते, उनके लिए उनका मन ही सबसे बड़ा शत्रु (दुश्मन) बन जाता है।"</p>
+    </div>
+
+    <div>
+        <p><b>3. डर का त्याग:</b><br>
+        "आत्मा अमर है, इसे कोई मार नहीं सकता। फिर व्यर्थ के डर से क्यों कांपते हो?"</p>
+    </div>
+</div>
